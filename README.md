@@ -4,11 +4,8 @@
 
 ## 설치
 
-이 플러그인은 `ai-solution-study` 저장소의 `demo-judge-plugin` 브랜치 루트에 있습니다.
-
 ```
-git clone -b demo-judge-plugin https://github.com/insooojin/ai-solution-study.git demo-judge
-/plugin marketplace add ./demo-judge
+/plugin marketplace add insooojin/demo-judge
 /plugin install demo-judge@demo-judge
 ```
 
