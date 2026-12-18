@@ -1,0 +1,11 @@
+{
+  "name": "demo-judge",
+  "owner": { "name": "insooojin" },
+  "plugins": [
+    {
+      "name": "demo-judge",
+      "source": "./",
+      "description": "발표 전 데모를 개발자 심사위원 입장에서 점검하고, 예상 질문과 데모 실패 대비책을 묻는 에이전트"
+    }
+  ]
+}
